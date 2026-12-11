@@ -6,17 +6,20 @@ This is a personal project to learn backend development with Python.
 
 ## Scope
 
-- Get familiar with building a REST API in Python using `FastAPI`
+- Build a REST API in Python using `FastAPI` ([main.py](./main.py))
     - Define data model classes
     - Create endpoints for CRUD operations
     - Map endpoints to functions and implement business logic
 - Verify endpoints
     - Manual testing: via `FastAPI`'s interactive GUI
-    - Automated testing: via `pytest` integration tests
-- Containerize with Docker / Podman
-    - Write instructions to build the program's environment in the `Dockerfile`
-    - Build the container image with Docker / Podman
-    - Run and verify the container
+    - Automated testing: via `pytest` integration tests ([test_main.py](./test_main.py))
+- DevOps focus
+    - Containerize with Docker / Podman
+        - Write instructions to build the program's environment in the [Dockerfile](./Dockerfile)
+        - Build the container image with Docker / Podman
+        - Run and verify the container
+    - Continuous Integration (CI)
+        - Write GitHub Actions workflow to automatically run unit/integration test suite and verify Docker image builds successfully on each push ([.github/workflows/ci.yml](.github/workflows/ci.yml))
 
 ## Run Locally
 

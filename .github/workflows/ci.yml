@@ -12,6 +12,9 @@ on:
     paths-ignore:
       - '**.md'
 
+permissions:
+  contents: read
+
 jobs:
   pytest:
     name: Run pytest

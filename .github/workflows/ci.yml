@@ -46,3 +46,13 @@ jobs:
 
       - name: Build image
         run: docker build -t book-tracker-api:test .
+
+      - name: Run Trivy vulnerability scanner
+        uses: aquasecurity/trivy-action@v0.36.0
+        with:
+          image-ref: 'book-tracker-api:test'
+          format: 'table'
+          exit-code: '1'
+          ignore-unfixed: true # Don't fail on low-priority alerts
+          vuln-type: 'os,library'
+          severity: 'CRITICAL,HIGH'

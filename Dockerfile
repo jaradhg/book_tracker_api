@@ -14,10 +14,6 @@ RUN pip install --no-cache-dir --upgrade pip setuptools wheel
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-# Remove unnecessary packages (to eliminate CVEs).
-RUN pip uninstall -y setuptools wheel && \
-    rm -rf /usr/local/lib/python3.13/site-packages/setuptools*
-
 # Copy the rest of the app into the container.
 COPY . .
 

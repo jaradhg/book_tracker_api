@@ -1,0 +1,2 @@
+# App does not use setuptools at runtime (bundled in base Python image).
+CVE-2025-47273

@@ -13,13 +13,16 @@ This is a personal project to learn backend development with Python.
 - Verify endpoints
     - Manual testing: via `FastAPI`'s interactive GUI
     - Automated testing: via `pytest` integration tests ([test_main.py](./test_main.py))
-- DevOps focus
+- DevOps / DevSecOps focus
     - Containerize with Docker / Podman
         - Write instructions to build the program's environment in the [Dockerfile](./Dockerfile)
         - Build the container image with Docker / Podman
         - Run and verify the container
     - Continuous Integration (CI)
         - Write GitHub Actions workflow to automatically run unit/integration test suite and verify Docker image builds successfully on each push ([.github/workflows/ci.yml](.github/workflows/ci.yml))
+    - Security automation
+        - Enable Advanced Security in the GitHub repository - CodeQL code scanning, secret protection
+        - Add Trivy vulnerability scanning step to CI pipeline ([.github/workflows/ci.yml](.github/workflows/ci.yml))
 
 ## Run Locally
 
